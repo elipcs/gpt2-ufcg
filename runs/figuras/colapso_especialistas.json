@@ -1,0 +1,68 @@
+{
+  "t2_moe_ativos": {
+    "0": {
+      "entropia_norm_final": 0.996547874138424,
+      "frac_max_final": 0.15086,
+      "frac_min_final": 0.10002
+    },
+    "1": {
+      "entropia_norm_final": 0.9871091548157269,
+      "frac_max_final": 0.16278,
+      "frac_min_final": 0.08193
+    },
+    "2": {
+      "entropia_norm_final": 0.9834563356788619,
+      "frac_max_final": 0.17749,
+      "frac_min_final": 0.06941
+    },
+    "3": {
+      "entropia_norm_final": 0.9711019796351034,
+      "frac_max_final": 0.2269,
+      "frac_min_final": 0.06177
+    }
+  },
+  "t3_moe_totais": {
+    "0": {
+      "entropia_norm_final": 0.9963513617333726,
+      "frac_max_final": 0.14145,
+      "frac_min_final": 0.10106
+    },
+    "1": {
+      "entropia_norm_final": 0.9776541391973176,
+      "frac_max_final": 0.18141,
+      "frac_min_final": 0.07564
+    },
+    "2": {
+      "entropia_norm_final": 0.9826636793790816,
+      "frac_max_final": 0.17326,
+      "frac_min_final": 0.07328
+    },
+    "3": {
+      "entropia_norm_final": 0.9709733891489609,
+      "frac_max_final": 0.22143,
+      "frac_min_final": 0.05481
+    }
+  },
+  "x_moe_ativos_sem_aux": {
+    "0": {
+      "entropia_norm_final": 0.9942961952958007,
+      "frac_max_final": 0.15351,
+      "frac_min_final": 0.09412
+    },
+    "1": {
+      "entropia_norm_final": 0.8324724841629856,
+      "frac_max_final": 0.39522,
+      "frac_min_final": 0.02745
+    },
+    "2": {
+      "entropia_norm_final": 0.7441785872388414,
+      "frac_max_final": 0.38648,
+      "frac_min_final": 0.00456
+    },
+    "3": {
+      "entropia_norm_final": 0.7054254975362245,
+      "frac_max_final": 0.45395,
+      "frac_min_final": 0.00249
+    }
+  }
+}

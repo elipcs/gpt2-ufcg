@@ -1,0 +1,13 @@
+modelo,camada,H_normalizada,especialistas_efetivos,abaixo_de_2pct,fracao_max,cramer_v_categoria,cramer_v_centro
+t2_moe_ativos,0,0.996,7.93,0,0.152,0.204,0.013
+t2_moe_ativos,1,0.988,7.8,0,0.158,0.298,0.018
+t2_moe_ativos,2,0.985,7.76,0,0.175,0.302,0.02
+t2_moe_ativos,3,0.972,7.55,0,0.221,0.33,0.038
+t3_moe_totais,0,0.997,7.94,0,0.146,0.187,0.011
+t3_moe_totais,1,0.979,7.66,0,0.181,0.312,0.016
+t3_moe_totais,2,0.981,7.69,0,0.176,0.346,0.025
+t3_moe_totais,3,0.972,7.54,0,0.22,0.333,0.023
+x_moe_ativos_sem_aux,0,0.993,7.89,0,0.155,0.211,0.013
+x_moe_ativos_sem_aux,1,0.84,5.74,0,0.391,0.354,0.016
+x_moe_ativos_sem_aux,2,0.764,4.89,2,0.379,0.211,0.025
+x_moe_ativos_sem_aux,3,0.719,4.46,3,0.445,0.289,0.033
