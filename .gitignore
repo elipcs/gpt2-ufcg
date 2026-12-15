@@ -1,0 +1,10 @@
+checkpoints/
+cache/
+corpus/
+corpus.zip
+*.pt
+*.npy
+!runs/extrapolacao/*.npy
+__pycache__/
+.pytest_cache/
+*.egg-info/
