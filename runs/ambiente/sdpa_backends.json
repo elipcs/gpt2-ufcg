@@ -1,0 +1,12 @@
+{
+  "gpu": "Tesla T4",
+  "capacidade_cuda": [
+    7,
+    5
+  ],
+  "torch": "2.14.1+cu130",
+  "FLASH_ATTENTION": "indisponível: No available kernel. Aborting execution.",
+  "EFFICIENT_ATTENTION": "OK",
+  "MATH": "OK",
+  "EFFICIENT_com_dropout_e_backward": "OK"
+}
