@@ -1,0 +1,26 @@
+{
+  "nome": "t2_moe_ativos",
+  "tok_s_regime": 116781.0,
+  "parametros": {
+    "total": 17733120,
+    "ativos_por_token": 11423232,
+    "embeddings": 4161536,
+    "cabeca_saida": 4096000,
+    "ffn_total": 8421376,
+    "ffn_ativos": 2111488,
+    "nao_embedding": 9475584
+  },
+  "passos": 837,
+  "tokens_treino": 27426816,
+  "val_loss": 4.962153104468551,
+  "val_ppl": 142.9011459958222,
+  "val_bpb": 1.4312619665834136,
+  "tempo_treino_s": 244.54524540901184,
+  "tempo_parede_s": 334.9616599082947,
+  "tok_s_medio": 112154.36208595075,
+  "memoria_pico_gb": 9.494916608,
+  "gpu": "Tesla T4",
+  "retomado_alguma_vez": false,
+  "sha256_final": "10a5db92bd41f6445b673c6530dd06b96c9344ca982d22b38e05cc1af7c43c9a",
+  "torch": "2.14.1+cu130"
+}
