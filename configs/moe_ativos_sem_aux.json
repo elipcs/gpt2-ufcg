@@ -1,0 +1,6 @@
+{
+  "base": "moe_ativos.json",
+  "nome": "x_moe_ativos_sem_aux",
+  "_comentario": "OPCIONAL (extensão): mesma config do treino 2 sem a loss de balanceamento, para ver se há colapso.",
+  "treino": {"aux_coef": 0.0}
+}

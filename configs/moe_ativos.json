@@ -1,0 +1,7 @@
+{
+  "base": "base.json",
+  "nome": "t2_moe_ativos",
+  "_comentario": "8 especialistas top-2 com dimensão oculta 512: 2 x 512 = 1024 = FFN do vanilla. Mesmos parâmetros ativos por token (+ roteador de 256x8 por camada).",
+  "modelo": {"n_experts": 8, "top_k": 2, "expert_hidden": 512},
+  "treino": {"aux_coef": 0.01}
+}

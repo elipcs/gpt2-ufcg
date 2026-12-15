@@ -1,0 +1,6 @@
+{
+  "base": "base.json",
+  "nome": "t4_rope",
+  "_comentario": "Única mudança: embedding posicional aprendido -> RoPE (theta=10000) em Q e K. Remove 256x256 = 65.536 parâmetros do pos_emb.",
+  "modelo": {"pos_emb": "rope", "rope_base": 10000.0, "rope_max_len": 4096}
+}
