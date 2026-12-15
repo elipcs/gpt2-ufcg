@@ -1,0 +1,26 @@
+{
+  "nome": "x_moe_ativos_sem_aux",
+  "tok_s_regime": 115984.5,
+  "parametros": {
+    "total": 17733120,
+    "ativos_por_token": 11423232,
+    "embeddings": 4161536,
+    "cabeca_saida": 4096000,
+    "ffn_total": 8421376,
+    "ffn_ativos": 2111488,
+    "nao_embedding": 9475584
+  },
+  "passos": 837,
+  "tokens_treino": 27426816,
+  "val_loss": 5.01124691730819,
+  "val_ppl": 150.09177154373248,
+  "val_bpb": 1.4454223734940075,
+  "tempo_treino_s": 242.98713445663452,
+  "tempo_parede_s": 334.6094982624054,
+  "tok_s_medio": 112873.53160212198,
+  "memoria_pico_gb": 9.496198144,
+  "gpu": "Tesla T4",
+  "retomado_alguma_vez": false,
+  "sha256_final": "12c5f7dd06944f32495400bbb8d00953319ecf40e950508a3eea7d51a8383999",
+  "torch": "2.14.1+cu130"
+}
