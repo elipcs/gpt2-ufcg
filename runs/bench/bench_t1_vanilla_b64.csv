@@ -1,0 +1,6 @@
+variante,tok_s,seg_por_passo,tempo_aquecimento_s,loss_ultimo_passo,mem_pico_alocada_gb,mem_pico_reservada_gb,gpu,torch,batch_size,passos
+0_livro_fp32,40948.1621,0.4001,19.3441,6.5038,7.2081,8.2187,Tesla T4,2.14.1+cu130,64,200
+1_+amp_fp16,73074.8364,0.2242,10.9406,6.5059,6.1536,7.2415,Tesla T4,2.14.1+cu130,64,200
+2_+sdpa,85083.7445,0.1926,9.8635,6.5075,5.6849,6.7256,Tesla T4,2.14.1+cu130,64,200
+3_+adamw_fused,85177.7041,0.1924,9.5638,6.5075,5.6849,6.7256,Tesla T4,2.14.1+cu130,64,200
+4_+compile,144986.9673,0.1130,30.9988,6.5014,4.5090,4.8297,Tesla T4,2.14.1+cu130,64,200

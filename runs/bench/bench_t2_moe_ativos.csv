@@ -1,0 +1,3 @@
+variante,tok_s,seg_por_passo,tempo_aquecimento_s,loss_ultimo_passo,mem_pico_alocada_gb,mem_pico_reservada_gb,gpu,torch,batch_size,passos
+3_+adamw_fused,74805.3603,0.4380,22.8084,6.4272,11.8850,14.1642,Tesla T4,2.14.1+cu130,128,200
+4_+compile,113581.5101,0.2885,34.6420,6.4218,9.5192,11.6958,Tesla T4,2.14.1+cu130,128,200
