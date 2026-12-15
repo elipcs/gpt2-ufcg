@@ -132,7 +132,7 @@ documentos, 27.451.491 tokens; validação: 1.152 documentos, 1.576.142 tokens).
 
 ## Hashes SHA-256 dos checkpoints finais
 
-Os checkpoints não estão no repositório. <!-- TODO: link para a pasta dos checkpoints -->
+Os checkpoints não estão no repositório. [link para a pasta dos checkpoints](https://drive.google.com/drive/folders/1Kadqnv0M1QT8quhnzaSF6AzQtDrGIzpk?usp=drive_link)
 
 | Checkpoint | SHA-256 |
 |---|---|
