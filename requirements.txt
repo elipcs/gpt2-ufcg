@@ -1,0 +1,7 @@
+tokenizers>=0.15
+numpy
+pandas
+pyarrow
+matplotlib
+pytest
+# torch>=2.4 (já instalado no Colab)
