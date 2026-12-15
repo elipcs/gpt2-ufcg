@@ -1,0 +1,26 @@
+{
+  "nome": "t3_moe_totais",
+  "tok_s_regime": 127048.5,
+  "parametros": {
+    "total": 11429376,
+    "ativos_por_token": 9847296,
+    "embeddings": 4161536,
+    "cabeca_saida": 4096000,
+    "ffn_total": 2117632,
+    "ffn_ativos": 535552,
+    "nao_embedding": 3171840
+  },
+  "passos": 837,
+  "tokens_treino": 27426816,
+  "val_loss": 5.146333394537041,
+  "val_ppl": 171.80040974123557,
+  "val_bpb": 1.4843861323678071,
+  "tempo_treino_s": 226.50049018859863,
+  "tempo_parede_s": 296.3971917629242,
+  "tok_s_medio": 121089.43330393103,
+  "memoria_pico_gb": 8.998790144,
+  "gpu": "Tesla T4",
+  "retomado_alguma_vez": false,
+  "sha256_final": "c407884f9465c492849a658cf27d0d5faa90107194f5337b7b3270b66f945d4f",
+  "torch": "2.14.1+cu130"
+}
