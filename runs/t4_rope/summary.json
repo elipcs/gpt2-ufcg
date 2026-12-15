@@ -1,0 +1,26 @@
+{
+  "nome": "t4_rope",
+  "tok_s_regime": 142359.0,
+  "parametros": {
+    "total": 11348480,
+    "ativos_por_token": 11348480,
+    "embeddings": 4096000,
+    "cabeca_saida": 4096000,
+    "ffn_total": 2102272,
+    "ffn_ativos": 2102272,
+    "nao_embedding": 3156480
+  },
+  "passos": 837,
+  "tokens_treino": 27426816,
+  "val_loss": 4.540473877880154,
+  "val_ppl": 93.73520863850091,
+  "val_bpb": 1.3096346353809998,
+  "tempo_treino_s": 221.09832525253296,
+  "tempo_parede_s": 305.188702583313,
+  "tok_s_medio": 124048.04952128777,
+  "memoria_pico_gb": 8.856306176,
+  "gpu": "Tesla T4",
+  "retomado_alguma_vez": false,
+  "sha256_final": "612e86c04ba7970282e43cef86b15b2e5f5d3ce321f58cf8383953c283c06013",
+  "torch": "2.14.1+cu130"
+}
