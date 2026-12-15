@@ -1,0 +1,26 @@
+{
+  "nome": "t1_vanilla",
+  "tok_s_regime": 145751.5,
+  "parametros": {
+    "total": 11414016,
+    "ativos_por_token": 11414016,
+    "embeddings": 4161536,
+    "cabeca_saida": 4096000,
+    "ffn_total": 2102272,
+    "ffn_ativos": 2102272,
+    "nao_embedding": 3156480
+  },
+  "passos": 837,
+  "tokens_treino": 27426816,
+  "val_loss": 5.058553981966908,
+  "val_ppl": 157.36280227390853,
+  "val_bpb": 1.4590674184918633,
+  "tempo_treino_s": 195.8704240322113,
+  "tempo_parede_s": 272.2584035396576,
+  "tok_s_medio": 140025.3056862204,
+  "memoria_pico_gb": 8.849165312,
+  "gpu": "Tesla T4",
+  "retomado_alguma_vez": false,
+  "sha256_final": "6da5f77316f2db6b474e29d3bda5a0104e2ea1c356de5277a370b9f01c8211fa",
+  "torch": "2.14.1+cu130"
+}

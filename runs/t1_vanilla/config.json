@@ -1,0 +1,35 @@
+{
+  "nome": "t1_vanilla",
+  "modelo": {
+    "vocab_size": 16000,
+    "context_length": 256,
+    "emb_dim": 256,
+    "n_heads": 4,
+    "n_layers": 4,
+    "drop_rate": 0.1,
+    "qkv_bias": false,
+    "ff_hidden": 1024,
+    "pos_emb": "aprendido",
+    "attn_impl": "sdpa",
+    "n_experts": 0
+  },
+  "treino": {
+    "seed": 123,
+    "epocas": 1,
+    "batch_size": 128,
+    "peak_lr": 0.001,
+    "initial_lr": 0.0001,
+    "min_lr": 1e-05,
+    "warmup_frac": 0.05,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "amp": true,
+    "fused_adamw": true,
+    "compile": true,
+    "aux_coef": 0.0,
+    "eval_frac": 0.1,
+    "log_every": 20,
+    "ckpt_every": 500,
+    "modo_bytes": "exato"
+  }
+}
