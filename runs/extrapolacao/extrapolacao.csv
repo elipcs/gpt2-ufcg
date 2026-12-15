@@ -1,0 +1,7 @@
+modelo,contexto,val_loss,val_bpb,loss_pos_lt_treino,loss_pos_ge_treino
+t4_rope,256,4.54047,1.30963,4.54047,
+t4_rope,512,4.60136,1.32720,4.54220,4.66053
+t4_rope,1024,4.77170,1.37633,4.53733,4.84983
+t1_vanilla,256,5.05855,1.45907,5.05855,
+t1_vanilla,512,n/a,n/a,n/a,n/a
+t1_vanilla,1024,n/a,n/a,n/a,n/a
