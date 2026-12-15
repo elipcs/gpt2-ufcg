@@ -1,0 +1,66 @@
+{
+  "ckpt": "/content/drive/MyDrive/atividade1/checkpoints/t3_moe_totais/final.pt",
+  "n_tokens": 1575936,
+  "camadas": [
+    {
+      "camada": 0,
+      "uso_especialistas_val": [
+        0.1456,
+        0.1081,
+        0.1359,
+        0.1053,
+        0.112,
+        0.1272,
+        0.1221,
+        0.1437
+      ],
+      "cramer_v_categoria": 0.18675321571462902,
+      "cramer_v_centro": 0.010980067561122667
+    },
+    {
+      "camada": 1,
+      "uso_especialistas_val": [
+        0.1135,
+        0.1051,
+        0.0753,
+        0.1634,
+        0.0878,
+        0.1661,
+        0.1806,
+        0.1082
+      ],
+      "cramer_v_categoria": 0.31220864441325197,
+      "cramer_v_centro": 0.01557330955010975
+    },
+    {
+      "camada": 2,
+      "uso_especialistas_val": [
+        0.1019,
+        0.0861,
+        0.1476,
+        0.0695,
+        0.1256,
+        0.1553,
+        0.1384,
+        0.1755
+      ],
+      "cramer_v_categoria": 0.3460189916635915,
+      "cramer_v_centro": 0.02459311374005268
+    },
+    {
+      "camada": 3,
+      "uso_especialistas_val": [
+        0.1267,
+        0.2195,
+        0.0572,
+        0.1371,
+        0.0989,
+        0.1151,
+        0.1413,
+        0.1042
+      ],
+      "cramer_v_categoria": 0.33283044625365354,
+      "cramer_v_centro": 0.02326091210216182
+    }
+  ]
+}
